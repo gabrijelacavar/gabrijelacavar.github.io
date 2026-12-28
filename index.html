@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<title>Gabrijela Ćavar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gabrijela Ćavar: slike, crteži, portreti, karikature i grafike. Široki Brijeg.">
+<meta property="og:title" content="Gabrijela Ćavar">
+<meta property="og:description" content="Slike, crteži, portreti, karikature i grafike.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Boje su uzete iz njezinih otisaka: plava tinta, crvena zastavica, narančasti otisak, žuta i zelena riba */
+:root{color-scheme:light;--bg:#fff;--ink:#141414;--soft:#5a5a58;--blue:#0b67a8;--red:#d3121e;--orange:#ff8a12;--yellow:#f8c91c;--green:#1d6b3f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-weight:600;line-height:1;letter-spacing:-.035em}
+h2{font-size:clamp(34px,4.6vw,52px)}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.w{max-width:1320px;margin-inline:auto;padding-inline:max(4vw,16px)}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.go:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+header .w{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header .m{font-weight:700;font-size:19px;letter-spacing:-.02em}
+nav{display:flex;gap:clamp(20px,2.6vw,34px);white-space:nowrap}
+nav a:hover{text-decoration:underline}
+#mb,nav .s{display:none}
+@media(max-width:760px){
+html:has(nav.open){overflow:hidden}
+header .m,#mb{position:relative;z-index:1;transition:color .3s .15s}
+header:has(nav.open) .m,header:has(nav.open) #mb{color:var(--mf,#fff)}
+#mb{display:flex;align-items:center;gap:12px;min-height:48px;font-weight:600}
+#mb i{position:relative;width:26px;height:12px}
+#mb i::before,#mb i::after{content:"";position:absolute;left:0;right:0;height:2.5px;background:currentColor;transition:transform .45s cubic-bezier(.7,0,.2,1)}
+#mb i::before{top:0}#mb i::after{bottom:0}
+#mb[aria-expanded=true] i::before{transform:translateY(4.75px) rotate(45deg)}
+#mb[aria-expanded=true] i::after{transform:translateY(-4.75px) rotate(-45deg)}
+/* Izbornik pada odozgo i prekrije cijeli ekran, a stavke padaju za njim jedna po jedna */
+nav{position:fixed;inset:0;height:100dvh;flex-direction:column;gap:0;background:var(--mc,var(--blue));color:var(--mf,#fff);padding:80px max(4vw,16px) max(20px,env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;transform:translateY(-100%);visibility:hidden;transition:transform .65s cubic-bezier(.76,0,.2,1),visibility 0s .65s}
+nav.open{transform:none;visibility:visible;transition:transform .65s cubic-bezier(.76,0,.2,1),visibility 0s}
+nav a{font-size:clamp(34px,min(13vw,10.5dvh),72px);font-weight:600;letter-spacing:-.035em;line-height:1.05;padding:.16em 0;opacity:0;transform:translateY(-46px);transition:opacity .25s,transform .25s}
+nav.open a{opacity:1;transform:none;transition:opacity .5s calc(.3s + var(--i)*.07s),transform .7s calc(.3s + var(--i)*.07s) cubic-bezier(.2,.9,.25,1)}
+nav .s{display:flex;margin-top:auto;font-size:18px;font-weight:500;letter-spacing:0}
+nav :focus-visible,header:has(nav.open) :focus-visible{outline-color:currentColor}
+}
+</style>
+<header><div class="w">
+  <a class="m" href="#vrh">mesht.art</a>
+  <button id="mb" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
+  <nav id="nav" aria-label="Glavni izbornik"><a style="--i:0" href="#ponuda">Ponuda</a><a style="--i:1" href="#radovi">Radovi</a><a style="--i:2" href="#narudzbe">Narudžbe</a><a style="--i:3" href="#o-meni">O meni</a><a style="--i:4" href="#kontakt">Kontakt</a><a class="s" style="--i:5" href="https://www.instagram.com/mest.ar.t/" target="_blank" rel="noopener">Instagram @mest.ar.t</a></nav>
+</div></header>
+
+<style>
+.hero{padding-block:clamp(22px,4vw,54px) clamp(56px,8vw,110px)}
+.hero .t{display:flex;justify-content:space-between;align-items:end;gap:20px 48px;flex-wrap:wrap;margin-bottom:clamp(24px,3.4vw,44px)}
+h1{font-size:clamp(44px,8.4vw,116px)}
+.hero p{max-width:27ch;font-size:clamp(17px,1.5vw,20px);line-height:1.35}
+.plates{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(5px,.8vw,11px)}
+.plates>*{aspect-ratio:3/4;width:100%;display:block;overflow:hidden}
+.plates img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+@media(hover:hover){.plates button:hover img{transform:scale(1.07)}}
+.plates svg{height:100%;width:100%}
+@media(max-width:560px){h1{font-size:12.2vw}.hero{padding-top:14px}.hero .t{gap:12px}.plates{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<main id="vrh">
+<section class="hero w">
+  <div class="t"><h1>Gabrijela Ćavar</h1><p>Slike, crteži, portreti, karikature i grafike. Široki Brijeg.</p></div>
+  <div class="plates" id="plates"></div>
+</section>
+
+<style>
+.offer{background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-bottom:clamp(56px,8vw,110px)}
+.offer .x{padding:clamp(40px,5vw,80px) max(4vw,16px)}
+.offer h2{font-size:clamp(20px,1.8vw,24px);letter-spacing:-.01em}
+.offer ul{list-style:none;margin:clamp(18px,2.4vw,32px) 0 0;padding:0;font-weight:600;font-size:clamp(46px,7vw,100px);line-height:1.04;letter-spacing:-.04em}
+.offer p{font-size:clamp(18px,1.6vw,22px);line-height:1.35}
+.offer img{width:100%;height:100%;object-fit:cover}
+@media(min-width:1400px){.offer .x{padding-left:calc((100vw - 1320px)/2 + 4vw)}}
+@media(max-width:760px){.offer{grid-template-columns:1fr}.offer ul{font-size:14.5vw}.offer img{aspect-ratio:5/4}}
+</style>
+<section class="offer" id="ponuda">
+  <div class="x"><h2>Što nudim</h2>
+  <ul><li>Slike</li><li>Crteži</li><li>Portreti</li><li>Karikature</li><li>Grafike</li></ul></div>
+  <img src="images/atelje.jpg" alt="Tragovi plave boje na radnom stolu">
+</section>
+
+<style>
+.works{padding-bottom:clamp(64px,9vw,130px)}
+.works h2{margin-bottom:clamp(24px,3.4vw,44px)}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(34px,5vw,72px) clamp(14px,2vw,28px);align-items:end}
+.k{grid-column:span var(--s)}
+.k .p{display:grid;grid-template-columns:repeat(var(--n,1),minmax(0,1fr));gap:clamp(6px,1vw,14px)}
+.k .p button{display:block;width:100%;transition:box-shadow .2s,transform .2s}
+@media(hover:hover){.k .p button:hover{box-shadow:9px 9px 0 var(--c);transform:translate(-4px,-4px)}}
+.k img{width:100%;height:auto}
+.k.all img{aspect-ratio:3/4;object-fit:cover}
+.k h3{font-size:19px;line-height:1.25;font-weight:600;margin-top:14px}
+.k p{color:var(--soft);font-size:16px;line-height:1.35}
+@media(max-width:700px){.k{grid-column:1/-1}.k .p{--n:var(--m,1)}}
+</style>
+<section class="works w" id="radovi">
+  <h2>Radovi</h2>
+  <div class="g" id="grid"></div>
+</section>
+
+<style>
+.order{background:var(--yellow)}
+.order .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,6vw,100px);align-items:center;padding-block:clamp(48px,7vw,104px)}
+.order p{margin:20px 0 28px;max-width:36ch;font-size:clamp(18px,1.6vw,21px);line-height:1.4}
+.order img{width:100%;aspect-ratio:5/6;object-fit:cover}
+@media(max-width:760px){.order .w{grid-template-columns:1fr}}
+</style>
+<section class="order" id="narudzbe"><div class="w">
+  <div><h2>Narudžbe po želji</h2>
+  <p>Slika, crtež, portret, karikatura ili grafika, po vašoj ideji. Pošaljite poruku, a sve ostalo dogovaramo zajedno.</p>
+  <a class="go" href="https://www.instagram.com/mest.ar.t/" target="_blank" rel="noopener">Naruči na @mest.ar.t</a></div>
+  <img src="images/ribe.jpg" alt="Zelene, plave i žute ribe na platnu" loading="lazy">
+</div></section>
+
+<style>
+.me .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,6vw,100px);align-items:center;padding-block:clamp(56px,8vw,120px)}
+.me .f{position:relative;padding:0 0 7% 7%}
+.me .f::before{content:"";position:absolute;left:0;bottom:0;width:62%;aspect-ratio:3/4;background:var(--red);clip-path:polygon(0 0,100% 0,100% 100%,50% 58%,0 100%)}
+.me img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover}
+.me p{margin-top:20px;max-width:40ch;font-size:clamp(18px,1.6vw,21px);line-height:1.45}
+@media(max-width:760px){.me .w{grid-template-columns:1fr}}
+</style>
+<section class="me" id="o-meni"><div class="w">
+  <div class="f"><img src="images/gabrijela.jpg" alt="Gabrijela Ćavar ispred slike u galeriji" loading="lazy"></div>
+  <div><h2>O meni</h2>
+  <p>Ja sam Gabrijela Ćavar, s Akademije likovnih umjetnosti u Širokom Brijegu. Radim slike, crteže, portrete, karikature i grafike.</p></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--orange)}
+footer .w{padding-block:clamp(48px,7vw,100px) 28px}
+.ig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(14px,2vw,28px);margin:clamp(28px,4vw,52px) 0 clamp(48px,7vw,96px)}
+.ig a{display:block;border-top:2px solid var(--ink);padding-top:14px;text-decoration:none;font-size:clamp(20px,2.7vw,36px);font-weight:600;letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}
+.ig a:hover{text-decoration:underline}
+.ig span{display:block;font-size:17px;font-weight:400;letter-spacing:0;margin-bottom:4px}
+.end{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;font-size:15px}
+@media(max-width:600px){.ig{grid-template-columns:1fr}}
+</style>
+<footer id="kontakt"><div class="w">
+  <h2>Javite se</h2>
+  <div class="ig">
+    <a href="https://www.instagram.com/mest.ar.t/" target="_blank" rel="noopener"><span>Narudžbe</span>@mest.ar.t</a>
+    <a href="https://www.instagram.com/gabrijela.cavar.art/" target="_blank" rel="noopener"><span>Osobni radovi</span>@gabrijela.cavar.art</a>
+  </div>
+  <div class="end"><span>© 2026 Gabrijela Ćavar</span><span>Izrada: Parzival Agency</span></div>
+</div></footer>
+
+<style>
+html:has(dialog[open]){overflow:hidden}
+dialog{border:0;padding:0;margin:0;width:100%;height:100dvh;max-width:none;max-height:none;background:var(--c);color:var(--f);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+dialog[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,min(36vw,420px));align-items:start}
+dialog :focus-visible{outline-color:currentColor}
+#pics{display:grid;gap:max(3vw,24px);padding:max(3vw,16px)}
+#pics figure{min-height:calc(100dvh - 2*max(3vw,16px));display:flex;flex-direction:column;justify-content:center;gap:12px}
+#pics img{width:auto;height:auto;max-height:calc(100dvh - 2*max(3vw,16px));margin-inline:auto}
+#pics .cap img{max-height:calc(100dvh - 2*max(3vw,16px) - 64px)}
+#pics figcaption{font-size:17px;line-height:1.4;max-width:56ch;margin-inline:auto}
+.info{position:sticky;top:0;min-height:100dvh;display:flex;flex-direction:column;padding:0 max(3vw,16px) 0 8px}
+.info button{min-height:48px;min-width:44px;font-weight:600}
+#x{align-self:flex-end;text-align:right}
+.txt{margin-block:auto;padding-block:16px}
+.info h3{font-size:clamp(30px,3vw,42px);line-height:1.05;letter-spacing:-.03em;font-weight:600}
+#op{margin-top:16px;font-size:18px;line-height:1.45}
+.info dl{margin:24px 0;border-top:1.5px solid currentColor}
+.info dl div{display:flex;gap:16px;padding:9px 0;border-bottom:1px solid currentColor;font-size:16px;line-height:1.35}
+.info dt{flex:0 0 88px}
+.info dd{margin:0;font-weight:600}
+.txt a{display:inline-flex;align-items:center;min-height:44px}
+.nav2{display:flex;justify-content:space-between;gap:22px;padding-block:8px;background:var(--c)}
+@media(max-width:760px){
+dialog[open]{display:flex;flex-direction:column;align-items:stretch}
+.info{display:contents}
+#x{order:-1;flex:none;position:sticky;top:0;z-index:1;width:100%;background:var(--c);padding:0 16px}
+#pics{flex:none;padding:4px 16px 0;gap:28px}
+#pics figure{min-height:0}
+#pics img,#pics .cap img{max-height:74dvh}
+#pics figcaption{margin-inline:0}
+.txt{flex:1 0 auto;margin:0;padding:24px 16px}
+.nav2{flex:none;position:sticky;bottom:0;padding:4px 16px max(4px,env(safe-area-inset-bottom,0px))}
+}
+@media(hover:hover){.info button:hover{text-decoration:underline}}
+</style>
+<dialog id="lb" aria-labelledby="lt">
+  <div id="pics"></div>
+  <div class="info">
+    <button id="x">Zatvori</button>
+    <div class="txt"><h3 id="lt" tabindex="-1" style="outline:0"></h3><p id="op"></p><dl id="dl"></dl><a href="https://www.instagram.com/mest.ar.t/" target="_blank" rel="noopener">Pitaj za ovaj rad na Instagramu</a></div>
+    <div class="nav2"><button id="pv">Prethodni rad</button><button id="nx">Sljedeći rad</button></div>
+  </div>
+</dialog>
+
+<script>
+{
+/* RADOVI: ovdje se dodaju i mijenjaju. s = širina od 12 stupaca, c = boja rada, slike = datoteke iz mape images,
+   o = opis (jedan tekst, ili popis tekstova, po jedan za svaku sliku), d = podaci koji se vide kad se rad otvori */
+const R=[
+ {t:'Svijet oko mene',
+  o:['Prizori složeni u tri reda, kao stranica slikovnog dnevnika. Uz crvenu zastavicu, krug i trokute stoje stablo s ljuljačkom, križ, rukopis i obrisi ostavljeni u bjelini papira.','Detalj: crvena zastavica, crni krug i trokut te bijeli križ na tamnoj podlozi.'],
+  d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika',Godina:'2024.'},
+  m:'Grafika, 2024.',s:8,c:'red',slike:['svijet','svijet-detalj'],w:1251,h:774},
+ {t:'Life choice',
+  o:['Bijeli križ nepravilnih, kao istrgnutih rubova na tamnozelenoj podlozi.','Detalj šire kompozicije: križ iznad crvene zastavice, okružen zelenim poljima i rukopisom.'],
+  d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika',Godina:'2025.'},
+  m:'Grafika, 2025.',s:4,c:'green',slike:['life-choice','life-choice-detalj'],w:896,h:1191},
+ {t:'Koncept',uvod:'Serija od šest radova: vrata, plavo lišće, križ, narančasti krajolik, cigarete i planina.',
+  o:['Stara drvena vrata s oguljenim okvirom. Oko njih je samo zrnata, tamna površina.', 'Grančica i lišće u plavoj, od gotovo bijele do tamnomodre.', 'Crveni križ preko sive, izgrebane podloge, s gustom teksturom pri dnu.', 'Žarko narančasti oblici na zagasitoj podlozi, uz siv, nazubljen rub na vrhu koji podsjeća na obzor.', 'Osam cigareta poredanih od cijele do opuška. Iza njih se jedva nazire crtež tijela.', 'Tamna, razlomljena masa koja se diže u vrh nalik planini.'],
+  d:{Vrsta:'Grafika',Serija:'Šest radova'},
+  m:'Serija od šest grafika',s:12,c:'red',svi:1,slike:['vrata','plavi','koncept3','narancasti','koncept2','koncept4'],w:896,h:1191},
+ {t:'Bez naziva',
+  o:'Ljudsko tijelo i lice stopljeni u jedan lik, građen gustim, oštrim potezima.',
+  d:{Vrsta:'Grafika',Tehnika:'Suha igla',Godina:'2023.',Dimenzije:'21 × 29,7 cm (A4)'},
+  m:'Grafika, 2023. 21 × 29,7 cm',s:4,c:'yellow',slike:['bez-naziva'],w:896,h:1191},
+ {t:'Marlboro',
+  o:'Niz prizora u tri reda oko crvene zastavice. Pravi list, grančica, stablo s ljuljačkom i ulomak novinskog teksta u krugu stoje uz bijele obrise.',
+  d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika',Godina:'2024.'},
+  m:'Grafika, 2024.',s:8,c:'red',slike:['otisak-2024'],w:1251,h:777},
+ {t:'Čista slučajnost br. 2',
+  o:'Dva reda prizora u dugom nizu. Među sivim poljima izdvajaju se zeleni ulomak, tamni krug i krošnja s tragom plave.',
+  d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika'},
+  m:'Grafika',s:12,c:'blue',slike:['slucajnost'],w:1251,h:770},
+ {t:'Ribe*',
+  o:'Zelene, plave i žute ribe, svaka s drukčijim uzorkom ljuski, na svijetlom platnu.',
+  d:{Podloga:'Platno'},
+  m:'Rad na platnu',c:'yellow',skriven:1,slike:['ribe']},
+ {t:'Lik*',
+  o:'Svijetli lik ostavljen u bjelini papira, između dvaju tamnih polja.',
+  d:{Vrsta:'Grafika'},
+  m:'Detalj grafike',c:'orange',skriven:1,slike:['fragment']}
+];
+const HEX={red:'#d3121e',green:'#1d6b3f',blue:'#0b67a8',orange:'#ff8a12',yellow:'#f8c91c'};
+const FG={red:'#fff',green:'#fff',blue:'#fff',orange:'#141414',yellow:'#141414'};
+const $=i=>document.getElementById(i);
+const flat=R.flatMap((r,i)=>r.slike.map((f,j)=>({r,i,j,f})));
+const at=f=>flat.findIndex(x=>x.f===f);
+
+/* Naslovni otisak: oblici i isječci radova */
+const sh=(d,c)=>`<svg viewBox="0 0 30 40" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="${HEX[c]}"/></svg>`;
+const ci=c=>`<svg viewBox="0 0 30 40" aria-hidden="true"><circle cx="15" cy="20" r="14.5" fill="${HEX[c]}"/></svg>`;
+const FLAG='M0 0H30V40L15 18 0 40Z',TRI='M15 6 30 36H0Z';
+const P=[sh(FLAG,'red'),['p-narancasti','narancasti'],ci('blue'),['p-vrata','vrata'],['p-riba-zelena','ribe'],sh(TRI,'yellow'),['p-kriz','koncept3'],['p-plavi','plavi'],
+ ['p-list','otisak-2024'],sh(TRI,'green'),['p-life','life-choice'],ci('orange'),['p-perje','otisak-2024'],sh(FLAG,'blue'),['p-lik','fragment'],sh('M0 0H30V40H0Z','yellow')];
+$('plates').innerHTML=P.map(p=>typeof p==='string'?p:`<button data-f="${p[1]}" aria-label="Otvori rad ${flat[at(p[1])].r.t.replace('*','')}"><img src="images/${p[0]}.jpg" alt=""></button>`).join('');
+
+$('grid').innerHTML=R.filter(r=>!r.skriven).map(r=>{
+  const v=r.svi?r.slike:[r.slike[0]];
+  return `<figure class="k${r.svi?' all':''}" style="--s:${r.s};--n:${v.length>3?3:v.length};--m:${v.length>1?2:1};--c:${HEX[r.c]}"><div class="p">${v.map(f=>`<button data-f="${f}" aria-label="Povećaj: ${r.t.replace('*','')}"><img src="images/${f}.jpg" width="${r.w}" height="${r.h}" alt="${r.t.replace('*','')}, ${r.m}" loading="lazy"></button>`).join('')}</div><figcaption><h3>${r.t}</h3><p>${r.m}</p></figcaption></figure>`}).join('');
+
+/* Izbornik na užim ekranima */
+const nav=$('nav'),mb=$('mb');
+/* Easter egg: svako otvaranje donosi sljedeću boju tinte */
+const INK=['blue','red','yellow','green','orange'];let ink=Math.floor(Math.random()*INK.length);
+const menu=o=>{if(o){const c=INK[ink++%INK.length],h=nav.closest('header');h.style.setProperty('--mc',HEX[c]);h.style.setProperty('--mf',FG[c])}
+  nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.firstElementChild.textContent=o?'Zatvori':'Menu';
+  document.querySelectorAll('main,footer').forEach(x=>x.inert=o)};
+mb.onclick=()=>menu(!nav.classList.contains('open'));
+document.querySelector('header').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
+matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches)menu(false)});
+
+/* Otvoreni rad: sve slike rada jedna ispod druge */
+let cur=0;const lb=$('lb');
+const show=(n,j=0)=>{cur=(n+R.length)%R.length;const r=R[cur],t=r.t.replace('*',''),many=r.slike.length>1,o=[].concat(r.o);
+  $('pics').innerHTML=r.slike.map((f,k)=>`<figure${many?' class="cap"':''}><img src="images/${f}.jpg" width="${k?896:r.w||896}" height="${f==='narancasti'?1115:k?1191:r.h||1118}" alt="${t}${many?', slika '+(k+1):''}">${many&&(k||r.uvod)?`<figcaption>${o[k]}</figcaption>`:''}</figure>`).join('');
+  $('lt').textContent=t;$('op').textContent=r.uvod||o[0];
+  $('dl').innerHTML=Object.entries(r.d).map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  lb.style.setProperty('--c',HEX[r.c]);lb.style.setProperty('--f',FG[r.c]);
+  if(!lb.open)lb.showModal();$('lt').focus({preventScroll:true});
+  lb.scrollTop=0;if(j)$('pics').children[j].scrollIntoView({block:'center',behavior:'instant'})};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){const x=flat[at(b.dataset.f)];show(x.i,x.j)}});
+$('x').onclick=()=>lb.close();$('pv').onclick=()=>show(cur-1);$('nx').onclick=()=>show(cur+1);
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+}
+</script>
+</body>
+</html>
