@@ -12,7 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* Boje su uzete iz njezinih otisaka: plava tinta, crvena zastavica, narančasti otisak, žuta i zelena riba */
-:root{color-scheme:light;--bg:#fff;--ink:#141414;--soft:#5a5a58;--blue:#0b67a8;--red:#d3121e;--orange:#ff8a12;--yellow:#f8c91c;--green:#1d6b3f}
+:root{color-scheme:light;--bg:#fff;--ink:#141414;--soft:#5a5a58;--blue:#0b67a8;--red:#d3121e;--orange:#ff8a12;--yellow:#f8c91c;--green:#1d6b3f;--teal:#14373b}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
@@ -61,7 +61,7 @@ nav :focus-visible,header:has(nav.open) :focus-visible{outline-color:currentColo
 <header><div class="w">
   <a class="m" href="#vrh">mesht.art</a>
   <button id="mb" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
-  <nav id="nav" aria-label="Glavni izbornik"><a style="--i:0" href="#ponuda">Ponuda</a><a style="--i:1" href="#radovi">Radovi</a><a style="--i:2" href="#narudzbe">Narudžbe</a><a style="--i:3" href="#o-meni">O meni</a><a style="--i:4" href="#kontakt">Kontakt</a><a class="s" style="--i:5" href="https://www.instagram.com/mest.ar.t/" target="_blank" rel="noopener">Instagram @mest.ar.t</a></nav>
+  <nav id="nav" aria-label="Glavni izbornik"><a style="--i:0" href="#ponuda">Ponuda</a><a style="--i:1" href="#krizni-put">Križni put</a><a style="--i:2" href="#radovi">Radovi</a><a style="--i:3" href="#narudzbe">Narudžbe</a><a style="--i:4" href="#o-meni">O meni</a><a style="--i:5" href="#kontakt">Kontakt</a><a class="s" style="--i:6" href="https://www.instagram.com/mest.ar.t/" target="_blank" rel="noopener">Instagram @mest.ar.t</a></nav>
 </div></header>
 
 <style>
@@ -83,7 +83,7 @@ h1{font-size:clamp(44px,8.4vw,116px)}
 </section>
 
 <style>
-.offer{background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-bottom:clamp(56px,8vw,110px)}
+.offer{background:var(--blue);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .offer .x{padding:clamp(40px,5vw,80px) max(4vw,16px)}
 .offer h2{font-size:clamp(20px,1.8vw,24px);letter-spacing:-.01em}
 .offer ul{list-style:none;margin:clamp(18px,2.4vw,32px) 0 0;padding:0;font-weight:600;font-size:clamp(46px,7vw,100px);line-height:1.04;letter-spacing:-.04em}
@@ -99,7 +99,30 @@ h1{font-size:clamp(44px,8.4vw,116px)}
 </section>
 
 <style>
-.works{padding-bottom:clamp(64px,9vw,130px)}
+.way{background:var(--teal);color:#fff;padding-block:clamp(48px,6.5vw,96px)}
+.way .h{display:flex;justify-content:space-between;align-items:end;gap:20px 48px;flex-wrap:wrap;margin-bottom:clamp(24px,3.4vw,44px)}
+.way .h p{margin-top:14px;max-width:44ch;font-size:clamp(17px,1.5vw,20px);line-height:1.4}
+.way .ar{display:flex;gap:10px}
+.way .ar button{width:52px;height:52px;border:1.5px solid #fff;display:grid;place-items:center}
+.way .ar button:disabled{opacity:.35;cursor:default}
+.way .ar svg{width:22px;height:22px}
+.way :focus-visible{outline-color:#fff}
+#way{display:flex;gap:clamp(14px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#ffffff80 transparent;padding:4px max(4vw,16px) 22px;scroll-padding-inline:max(4vw,16px)}
+@media(min-width:1320px){#way,.way #way{padding-inline:calc((100vw - 1320px)/2 + 4vw);scroll-padding-inline:calc((100vw - 1320px)/2 + 4vw)}}
+#way button{flex:0 0 clamp(250px,31vw,410px);scroll-snap-align:start}
+#way img{width:100%;height:auto}
+#way b{display:block;margin-top:14px;font-weight:600;font-size:18px;line-height:1.3}
+@media(max-width:560px){#way button{flex-basis:80vw}}
+@media(hover:hover){#way button:hover b{text-decoration:underline;text-underline-offset:.2em}}
+</style>
+<section class="way" id="krizni-put">
+  <div class="w h"><div><h2>Križni put</h2><p>Četrnaest postaja u slijepom tisku, 2026. Crtež je utisnut u papir bez boje, pa se vidi tek kad svjetlo padne sa strane.</p></div>
+  <div class="ar"><button id="wp" aria-label="Prethodne postaje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button id="wn" aria-label="Sljedeće postaje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div>
+  <div id="way" tabindex="0" role="group" aria-label="Postaje križnog puta"></div>
+</section>
+
+<style>
+.works{padding-block:clamp(56px,8vw,110px) clamp(64px,9vw,130px)}
 .works h2{margin-bottom:clamp(24px,3.4vw,44px)}
 .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(34px,5vw,72px) clamp(14px,2vw,28px);align-items:end}
 .k{grid-column:span var(--s)}
@@ -172,8 +195,9 @@ dialog[open]{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,min(3
 dialog :focus-visible{outline-color:currentColor}
 #pics{display:grid;gap:max(3vw,24px);padding:max(3vw,16px)}
 #pics figure{min-height:calc(100dvh - 2*max(3vw,16px));display:flex;flex-direction:column;justify-content:center;gap:12px}
-#pics img{width:auto;height:auto;max-height:calc(100dvh - 2*max(3vw,16px));margin-inline:auto}
-#pics .cap img{max-height:calc(100dvh - 2*max(3vw,16px) - 64px)}
+#pics{--mh:calc(100dvh - 2*max(3vw,16px))}
+#pics .cap{--mh:calc(100dvh - 2*max(3vw,16px) - 64px)}
+#pics img{width:min(100%,calc(var(--mh)*var(--r)));height:auto;aspect-ratio:var(--r);margin-inline:auto}
 #pics figcaption{font-size:17px;line-height:1.4;max-width:56ch;margin-inline:auto}
 .info{position:sticky;top:0;min-height:100dvh;display:flex;flex-direction:column;padding:0 max(3vw,16px) 0 8px}
 .info button{min-height:48px;min-width:44px;font-weight:600}
@@ -193,7 +217,7 @@ dialog[open]{display:flex;flex-direction:column;align-items:stretch}
 #x{order:-1;flex:none;position:sticky;top:0;z-index:1;width:100%;background:var(--c);padding:0 16px}
 #pics{flex:none;padding:4px 16px 0;gap:28px}
 #pics figure{min-height:0}
-#pics img,#pics .cap img{max-height:74dvh}
+#pics,#pics .cap{--mh:74dvh}
 #pics figcaption{margin-inline:0}
 .txt{flex:1 0 auto;margin:0;padding:24px 16px}
 .nav2{flex:none;position:sticky;bottom:0;padding:4px 16px max(4px,env(safe-area-inset-bottom,0px))}
@@ -234,10 +258,46 @@ const R=[
   o:'Niz prizora u tri reda oko crvene zastavice. Pravi list, grančica, stablo s ljuljačkom i ulomak novinskog teksta u krugu stoje uz bijele obrise.',
   d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika',Godina:'2024.'},
   m:'Grafika, 2024.',s:8,c:'red',slike:['otisak-2024'],w:1251,h:777},
+ {t:'Sjećanja',
+  o:'Prizori u četiri reda, a preko prvog se spušta zelena. Među njima su dvoje djece, čamac, stablo s ljuljačkom, cigarete i bijeli križ.',
+  d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika',Godina:'2025.'},
+  m:'Grafika, 2025.',s:6,c:'green',slike:['sjecanja'],w:1200,h:800},
+ {t:'Bez naziva',
+  o:'Dvoje djece, čamac na mirnoj vodi, planina i stablo s ljuljačkom, okruženi korijenjem i rukopisom.',
+  d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika',Godina:'2025.'},
+  m:'Grafika, 2025.',s:6,c:'yellow',slike:['bez-naziva-2025'],w:1024,h:696},
  {t:'Čista slučajnost br. 2',
   o:'Dva reda prizora u dugom nizu. Među sivim poljima izdvajaju se zeleni ulomak, tamni krug i krošnja s tragom plave.',
   d:{Vrsta:'Grafika',Tehnika:'Kombinirana tehnika'},
   m:'Grafika',s:12,c:'blue',slike:['slucajnost'],w:1251,h:770},
+ {t:'I. Isus osuđen na smrt',o:'Prikazan je sudački čekić, znak presude kojom je Isus osuđen na smrt.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, I. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-01'],w:1200,h:1720},
+ {t:'II. Isus prima na se križ',o:'Prikazane su ruke Isusove kako drži križ.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, II. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-02'],w:1200,h:1720},
+ {t:'III. Isus pada prvi put pod križem',o:'Prikazan je križ koji se nagnuo u padu.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, III. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-03'],w:1200,h:1720},
+ {t:'IV. Isus susreće svoju svetu majku',o:'Prikazan je nagnuti križ, a uz njega krug kao znak susreta s majkom.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, IV. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-04'],w:1200,h:1720},
+ {t:'V. Šimun Cirenac pomaže Isusu nositi križ',o:'Prikazana je jedna kosa crta, kao greda križa koju Šimun pomaže nositi.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, V. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-05'],w:1200,h:1720},
+ {t:'VI. Veronika pruža Isusu rubac',o:'Prikazan je Veronikin rubac, sa svim nitima i naborima.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, VI. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-06'],w:1200,h:1720},
+ {t:'VII. Isus pada drugi put pod križem',o:'Prikazan je križ koji ponovno pada, bliže rubu.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, VII. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-07'],w:1200,h:1720},
+ {t:'VIII. Isus tješi jeruzalemske žene',o:'Prikazana su četiri kruga, kao žene uz put, a nasuprot njima križ.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, VIII. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-08'],w:1200,h:1720},
+ {t:'IX. Isus pada treći put pod križem',o:'Prikazan je križ koji gotovo leži na tlu.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, IX. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-09'],w:1200,h:1720},
+ {t:'X. Isusa svlače',o:'Prikazana je Isusova haljina, svučena i odbačena.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, X. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-10'],w:1200,h:1720},
+ {t:'XI. Isusa pribijaju na križ',o:'Prikazani su tragovi čavala na rukama i nogama te rana na boku.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, XI. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-11'],w:1200,h:1720},
+ {t:'XII. Isus umire na križu',o:'Prikazan je prazan okvir, bez ijedne crte.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, XII. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-12'],w:1200,h:1720},
+ {t:'XIII. Isusa skidaju s križa',o:'Prikazan je križ, a uz njega tijelo: krug kao glava i dvije crte.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, XIII. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-13'],w:1200,h:1720},
+ {t:'XIV. Isusa polažu u grob',o:'Prikazan je kamen groba s dubokom pukotinom.',
+  d:{Tehnika:'Slijepi tisak',Godina:'2026.',Serija:'Križni put, XIV. postaja'},c:'teal',g:'postaja',skriven:1,slike:['postaja-14'],w:1200,h:1720},
  {t:'Ribe*',
   o:'Zelene, plave i žute ribe, svaka s drukčijim uzorkom ljuski, na svijetlom platnu.',
   d:{Podloga:'Platno'},
@@ -247,8 +307,8 @@ const R=[
   d:{Vrsta:'Grafika'},
   m:'Detalj grafike',c:'orange',skriven:1,slike:['fragment']}
 ];
-const HEX={red:'#d3121e',green:'#1d6b3f',blue:'#0b67a8',orange:'#ff8a12',yellow:'#f8c91c'};
-const FG={red:'#fff',green:'#fff',blue:'#fff',orange:'#141414',yellow:'#141414'};
+const HEX={red:'#d3121e',green:'#1d6b3f',blue:'#0b67a8',orange:'#ff8a12',yellow:'#f8c91c',teal:'#14373b'};
+const FG={red:'#fff',green:'#fff',blue:'#fff',orange:'#141414',yellow:'#141414',teal:'#fff'};
 const $=i=>document.getElementById(i);
 const flat=R.flatMap((r,i)=>r.slike.map((f,j)=>({r,i,j,f})));
 const at=f=>flat.findIndex(x=>x.f===f);
@@ -265,6 +325,14 @@ $('grid').innerHTML=R.filter(r=>!r.skriven).map(r=>{
   const v=r.svi?r.slike:[r.slike[0]];
   return `<figure class="k${r.svi?' all':''}" style="--s:${r.s};--n:${v.length>3?3:v.length};--m:${v.length>1?2:1};--c:${HEX[r.c]}"><div class="p">${v.map(f=>`<button data-f="${f}" aria-label="Povećaj: ${r.t.replace('*','')}"><img src="images/${f}.jpg" width="${r.w}" height="${r.h}" alt="${r.t.replace('*','')}, ${r.m}" loading="lazy"></button>`).join('')}</div><figcaption><h3>${r.t}</h3><p>${r.m}</p></figcaption></figure>`}).join('');
 
+/* Križni put: vodoravni niz postaja */
+const kp=R.filter(r=>r.g),way=$('way');
+way.innerHTML=kp.map(r=>`<button data-f="${r.slike[0]}"><img src="images/${r.slike[0]}-m.jpg" width="640" height="918" alt="" loading="lazy"><b>${r.t}</b></button>`).join('');
+const step=d=>{const c=way.children,w=c[1].offsetLeft-c[0].offsetLeft;way.scrollBy({left:d*w*Math.max(1,Math.floor(way.clientWidth/w)-1),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const ends=()=>{$('wp').disabled=way.scrollLeft<8;$('wn').disabled=way.scrollLeft>way.scrollWidth-way.clientWidth-8};
+$('wp').onclick=()=>step(-1);$('wn').onclick=()=>step(1);way.addEventListener('scroll',ends,{passive:true});addEventListener('resize',ends);ends();
+way.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}});
+
 /* Izbornik na užim ekranima */
 const nav=$('nav'),mb=$('mb');
 /* Easter egg: svako otvaranje donosi sljedeću boju tinte */
@@ -280,15 +348,16 @@ matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches)menu(
 /* Otvoreni rad: sve slike rada jedna ispod druge */
 let cur=0;const lb=$('lb');
 const show=(n,j=0)=>{cur=(n+R.length)%R.length;const r=R[cur],t=r.t.replace('*',''),many=r.slike.length>1,o=[].concat(r.o);
-  $('pics').innerHTML=r.slike.map((f,k)=>`<figure${many?' class="cap"':''}><img src="images/${f}.jpg" width="${k?896:r.w||896}" height="${f==='narancasti'?1115:k?1191:r.h||1118}" alt="${t}${many?', slika '+(k+1):''}">${many&&(k||r.uvod)?`<figcaption>${o[k]}</figcaption>`:''}</figure>`).join('');
-  $('lt').textContent=t;$('op').textContent=r.uvod||o[0];
+  $('pics').innerHTML=r.slike.map((f,k)=>`<figure${many?' class="cap"':''}><img src="images/${f}.jpg" style="--r:${f==='narancasti'?896/1115:r.w===1200?1200/r.h:k?896/1191:(r.w||896)/(r.h||1118)}" loading="${k>1?'lazy':'eager'}" alt="${t}${many?', slika '+(k+1):''}">${many&&(k||r.uvod)?`<figcaption>${o[k]}</figcaption>`:''}</figure>`).join('');
+  $('lt').textContent=t;$('pv').textContent=r.g?'Prethodna postaja':'Prethodni rad';$('nx').textContent=r.g?'Sljedeća postaja':'Sljedeći rad';$('op').textContent=r.uvod||o[0];
   $('dl').innerHTML=Object.entries(r.d).map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
   lb.style.setProperty('--c',HEX[r.c]);lb.style.setProperty('--f',FG[r.c]);
   if(!lb.open)lb.showModal();$('lt').focus({preventScroll:true});
   lb.scrollTop=0;if(j)$('pics').children[j].scrollIntoView({block:'center',behavior:'instant'})};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){const x=flat[at(b.dataset.f)];show(x.i,x.j)}});
-$('x').onclick=()=>lb.close();$('pv').onclick=()=>show(cur-1);$('nx').onclick=()=>show(cur+1);
-lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+$('x').onclick=()=>lb.close();const go=d=>{const L=R.filter(r=>r.g===R[cur].g);show(R.indexOf(L[(L.indexOf(R[cur])+d+L.length)%L.length]))};
+$('pv').onclick=()=>go(-1);$('nx').onclick=()=>go(1);
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
 }
 </script>
 </body>
